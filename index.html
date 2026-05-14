@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VIDA::MedLab</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <!-- Global pagina, logos, e textos -->
+  <body class="login">
+    <div class="login-farm">
+      <div class="client-logo">
+        <img
+          src="https://medlab.sisvida.com.br/generic_image_show/1?class=Empresa&field=binary_data_logo_topo&type=image/png"
+          alt="Logo MedLab"
+        />
+      </div>
+      <h1>Acesso a resultados</h1>
+      <!-- Inputs -->
+      <input
+        class="inputs"
+        id="inputData"
+        onclick="inputDataClick()"
+        onblur="inputDataOut()"
+        type="text"
+        placeholder="Data de Nascimento"
+      />
+      <input
+        class="inputs"
+        id="inputSenha"
+        type="text"
+        placeholder="Código de Acesso"
+      />
+      <!-- Botão para acessar sistemas criado em <p> com função onclick para uma melhor estilação -->
+      <p id="botaoEntrar" onclick="botaoEntrar()">ENTRAR</p>
+    </div>
+    <!-- Footer ou rodapé -->
+    <footer>
+      <div class="footer">
+        <h1>Licenciado Por</h1>
+        <img
+          src="https://medlab.sisvida.com.br/images/layout/logo-vida-lilasnew.png?1773780794"
+          alt=""
+        />
+      </div>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>

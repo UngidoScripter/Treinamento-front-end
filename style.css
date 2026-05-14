@@ -1,0 +1,74 @@
+/* Global  */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 0;
+}
+.login {
+  background-color: white;
+}
+
+.login-farm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 90px;
+}
+.login-farm h1 {
+  color: #7b1413;
+  text-transform: uppercase;
+  font-family: 'Open sans';
+  font-size: 130%;
+  line-height: normal;
+  font-weight: 500;
+}
+.login .login-farm .client-logo img {
+  position: relative;
+  width: 280px;
+  display: block;
+  align-items: center;
+}
+
+/* Interação com usuario botão e inputs */
+.inputs {
+  width: 330px;
+  height: 25px;
+  padding: 3px;
+  margin: 4.2px;
+  color: #7b1413;
+}
+#botaoEntrar {
+  background-color: #7b1413;
+  color: white;
+  width: 90px;
+  padding: 6px;
+  font-family: 'Open sans';
+  font-style: normal;
+  font-size: 90%;
+  text-align: center;
+}
+
+#botaoEntrar:hover {
+  background-color: #8c1817;
+  cursor: pointer;
+}
+/* Footer rodapé */
+footer .footer {
+  display: flex;
+  justify-content: center;
+  background-color: #a73093;
+}
+.footer h1 {
+  color: white;
+  font-size: 92%;
+  text-transform: uppercase;
+  font-family: 'OPEN SANS';
+  line-height: normal;
+  font-weight: 100;
+}
+.footer img {
+  width: 90px;
+}
